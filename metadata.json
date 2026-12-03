@@ -1,0 +1,6 @@
+{
+  "name": "Apex Tuition AI Study Companion",
+  "description": "Mobile-friendly web app for students to generate 5-bullet summaries and practice MCQs from class notes using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
